@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: nginx:pr15-does-not-exist
+          image: nginx:1.31.10-alpine
           imagePullPolicy: IfNotPresent
           command: ["/bin/sh", "-c"]
           args:
